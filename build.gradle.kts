@@ -63,7 +63,6 @@ kotlin {
         jvmMain {
             dependencies {
                 implementation(libs.kotlin.stdlib.jdk8)
-                implementation(libs.ktor.client.cio.jvm)
 
                 // AWS SDK
                 implementation(awssdk.services.s3)
